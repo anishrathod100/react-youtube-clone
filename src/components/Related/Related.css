@@ -1,0 +1,23 @@
+.related {
+  flex-basis: 30%;
+}
+.video_list {
+  display: flex;
+  gap: 5px;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.video_list img {
+  width: 50%;
+  flex-basis: 49%;
+  border-radius: 8px;
+}
+.vid_info {
+  flex-basis: 49%;
+}
+.vid_info h4 {
+  font-size: 14px;
+}
+.vid_info p {
+  font-size: 12px;
+}

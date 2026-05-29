@@ -1,0 +1,28 @@
+.feed {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 10px;
+}
+.card {
+  width: 100%;
+}
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+.card h2 {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #222;
+}
+.card h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 5px 0;
+  color: #555;
+}
+.card p {
+  font-size: 14px;
+}
