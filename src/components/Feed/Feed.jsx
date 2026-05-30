@@ -7,7 +7,6 @@ import moment from "moment";
 import Loading from "../Loading/Loading";
 const Feed = () => {
   const { data, loading, search } = useData();
-  console.log(data);
   return (
     <>
       <div className="feed">

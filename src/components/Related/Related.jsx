@@ -4,7 +4,6 @@ import { API_KEY, value_converter } from "../../data";
 
 const Related = ({ categoryId }) => {
   const [apiData, setApiData] = useState([]);
-  console.log(apiData);
   const fetchData = async () => {
     const api = `https://youtube.googleapis.com/youtube/v3/videos?part=snippet%2CcontentDetails%2Cstatistics&chart=mostPopular&regionCode=US&maxResults=50&videoCategoryId=${categoryId}&key=${API_KEY}`;
 
